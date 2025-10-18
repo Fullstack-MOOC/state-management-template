@@ -1,0 +1,12 @@
+{
+  "name": "short4-tests",
+  "version": "1.0.0",
+  "description": "Cypress tests for Short Assignment 4 (Zustand refactor).",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^15.5.0"
+  }
+}
